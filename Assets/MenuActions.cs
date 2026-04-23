@@ -7,12 +7,18 @@ public class MenuActions : MonoBehaviour
 
     public void IniciaJogo()
     {
-        GameController.Init();
         SceneManager.LoadScene(1);
     }
 
     public void Menu()
     {
         SceneManager.LoadScene(0);
+    }
+
+    // ESC em qualquer cena volta ao menu (anti-softlock)
+    void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.Escape))
+            SceneManager.LoadScene(0);
     }
 }

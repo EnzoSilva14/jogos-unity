@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sed -n '3018,3060p' \"C:/Users/enzod/OneDrive/Área de Trabalho/Insper/JOGOS/tutorial/tutorial/Assets/Scenes/SampleScene.unity\")",
+      "Bash(sed -n '2074,2115p' \"C:/Users/enzod/OneDrive/Área de Trabalho/Insper/JOGOS/tutorial/tutorial/Assets/Scenes/SampleScene.unity\")",
+      "Bash(powershell Compress-Archive -Path Build -DestinationPath Build.zip -Force)"
+    ]
+  }
+}
